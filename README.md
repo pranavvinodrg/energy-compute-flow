@@ -23,6 +23,6 @@ Every company entry is dual-sourced where possible and carries a last-verified d
 
 Running locally:
 
-Download index.html and open it in any browser. It is fully self-contained, no server, no build step, no network required.
+Download index copy.html and open it in any browser. It is fully self-contained, no server, no build step, no network required.
 
 Nothing here is investment advice.
